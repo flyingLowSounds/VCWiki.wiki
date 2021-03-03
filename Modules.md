@@ -52,3 +52,35 @@ M O O D | [RobRichards](https://github.com/rhrhunter/vcv-robrichards) | rhrhunte
 MkII Automatone | [RobRichards](https://github.com/rhrhunter/vcv-robrichards) | rhrhunter | Y | Y | N
 Thermae | [RobRichards](https://github.com/rhrhunter/vcv-robrichards) | rhrhunter | Y | Y | N
 Warped Vinyl Hifi | [RobRichards](https://github.com/rhrhunter/vcv-robrichards) | rhrhunter | Y | Y | N
+NoteTake | [SchmickleWorks](https://github.com/cclark2a/SchmickleWorks) | cclark2a | Y | Y* currently generates error so that building fails | N 
+Abr | [Southpole](https://github.com/gbrandt1/southpole-vcvrack/issues/36#issuecomment-543947766) | gbrandt1/netboy3 | Y | N | N
+Annuli | [Southpole](https://github.com/gbrandt1/southpole-vcvrack/issues/36#issuecomment-543947766) | gbrandt1/netboy3 | Y | N | N
+Aux | [Southpole](https://github.com/gbrandt1/southpole-vcvrack/issues/36#issuecomment-543947766) | gbrandt1/netboy3 | Y | N | N
+Balaclava | [Southpole](https://github.com/gbrandt1/southpole-vcvrack/issues/36#issuecomment-543947766) | gbrandt1/netboy3 | Y | N | N
+Bandana | [Southpole](https://github.com/gbrandt1/southpole-vcvrack/issues/36#issuecomment-543947766) | gbrandt1/netboy3 | Y | N | N
+Blank16HP | [Southpole](https://github.com/gbrandt1/southpole-vcvrack/issues/36#issuecomment-543947766) | gbrandt1/netboy3 | Y | N | N
+Blank1HP | [Southpole](https://github.com/gbrandt1/southpole-vcvrack/issues/36#issuecomment-543947766) | gbrandt1/netboy3 | Y | N | N
+Blank2HP | [Southpole](https://github.com/gbrandt1/southpole-vcvrack/issues/36#issuecomment-543947766) | gbrandt1/netboy3 | Y | N | N
+Blank42HP | [Southpole](https://github.com/gbrandt1/southpole-vcvrack/issues/36#issuecomment-543947766) | gbrandt1/netboy3 | Y | N | N
+Blank4HP | [Southpole](https://github.com/gbrandt1/southpole-vcvrack/issues/36#issuecomment-543947766) | gbrandt1/netboy3 | Y | N | N
+Blank8HP | [Southpole](https://github.com/gbrandt1/southpole-vcvrack/issues/36#issuecomment-543947766) | gbrandt1/netboy3 | Y | N | N
+But | [Southpole](https://github.com/gbrandt1/southpole-vcvrack/issues/36#issuecomment-543947766) | gbrandt1/netboy3 | Y | N | N
+CornrowsX | [Southpole](https://github.com/gbrandt1/southpole-vcvrack/issues/36#issuecomment-543947766) | gbrandt1/netboy3 | Y | N | N
+Deux Etagères | [Southpole](https://github.com/gbrandt1/southpole-vcvrack/issues/36#issuecomment-543947766) | gbrandt1/netboy3 | Y | N | N
+Etagères | [Southpole](https://github.com/gbrandt1/southpole-vcvrack/issues/36#issuecomment-543947766) | gbrandt1/netboy3 | Y | N | N
+Falls | [Southpole](https://github.com/gbrandt1/southpole-vcvrack/issues/36#issuecomment-543947766) | gbrandt1/netboy3 | Y | N | N
+Ftagn | [Southpole](https://github.com/gbrandt1/southpole-vcvrack/issues/36#issuecomment-543947766) | gbrandt1/netboy3 | Y | N | N
+Gnome | [Southpole](https://github.com/gbrandt1/southpole-vcvrack/issues/36#issuecomment-543947766) | gbrandt1/netboy3 | Y | N | N
+Fuse | [Southpole](https://github.com/gbrandt1/southpole-vcvrack/issues/36#issuecomment-543947766) | gbrandt1/netboy3 | Y | N | N
+Piste | [Southpole](https://github.com/gbrandt1/southpole-vcvrack/issues/36#issuecomment-543947766) | gbrandt1/netboy3 | Y | N | N
+Pulse | [Southpole](https://github.com/gbrandt1/southpole-vcvrack/issues/36#issuecomment-543947766) | gbrandt1/netboy3 | Y | N | N
+Rakes | [Southpole](https://github.com/gbrandt1/southpole-vcvrack/issues/36#issuecomment-543947766) | gbrandt1/netboy3 | Y | N | N
+Riemann | [Southpole](https://github.com/gbrandt1/southpole-vcvrack/issues/36#issuecomment-543947766) | gbrandt1/netboy3 | Y | N | N
+SNS | [Southpole](https://github.com/gbrandt1/southpole-vcvrack/issues/36#issuecomment-543947766) | gbrandt1/netboy3 | Y | N | N
+Smoke | [Southpole](https://github.com/gbrandt1/southpole-vcvrack/issues/36#issuecomment-543947766) | gbrandt1/netboy3 | Y | N | N
+Smoke (Parasites) | [Southpole](https://github.com/gbrandt1/southpole-vcvrack/issues/36#issuecomment-549085244) | gbrandt1/netboy3 | Y | N | N
+Snake | [Southpole](https://github.com/gbrandt1/southpole-vcvrack/issues/36#issuecomment-543947766) | gbrandt1/netboy3 | Y | N | N
+Splash | [Southpole](https://github.com/gbrandt1/southpole-vcvrack/issues/36#issuecomment-543947766) | gbrandt1/netboy3 | Y | N | N
+Splash (Parasites) | [Southpole](https://github.com/gbrandt1/southpole-vcvrack/issues/36#issuecomment-549085244) | gbrandt1/netboy3 | Y | N | N
+Sssh | [Southpole](https://github.com/gbrandt1/southpole-vcvrack/issues/36#issuecomment-543947766) | gbrandt1/netboy3 | Y | N | N
+Wriggle | [Southpole](https://github.com/gbrandt1/southpole-vcvrack/issues/36#issuecomment-543947766) | gbrandt1/netboy3 | Y | N | N

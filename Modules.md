@@ -158,7 +158,6 @@ Module | Plugin | Developer | Free? | Build from Source? | Polyphonic?
 -------|--------|-----------|-------|--------------------|-------------
 
 2. Modules in library, free, open-source  
-TODO
 
 Module | Plugin | Developer | Polyphonic?
 -------|--------|-----------|-------------
@@ -2019,13 +2018,382 @@ P (Pan) | Vitamin | Xavier Shay
 Palette | Atelier | Xenakios (Panel Design by Pyer)
 
 3. Modules in library, free, closed-source  
-TODO
 
-Module | Plugin | Developer | Free? | Build from Source? | Polyphonic?
--------|--------|-----------|-------|--------------------|-------------
+Module | Plugin | Developer | Polyphonic?
+-------|--------|-----------|-------------
+Entferner LE - Low-Pass Filter | Oxidlab Entferner Free Modules | Alexander Schadenberger
+Entferner Plate L | Oxidlab Entferner Free Modules | Alexander Schadenberger
+Ball of Confusion | Frequency Domain | almostEric with JerrySV, Jatin Chowdhury
+Box of Revelation | Frequency Domain | almostEric with JerrySV, Jatin Chowdhury
+Dance This Mesh Around | Frequency Domain | almostEric with JerrySV, Jatin Chowdhury
+Delayed Reaction | Frequency Domain | almostEric with JerrySV, Jatin Chowdhury
+Freudian Slip | Frequency Domain | almostEric with JerrySV, Jatin Chowdhury
+Grains Of Wrath | Frequency Domain | almostEric with JerrySV, Jatin Chowdhury
+Harmonic Convergence | Frequency Domain | almostEric with JerrySV, Jatin Chowdhury
+Heat Of The Moment | Frequency Domain | almostEric with JerrySV, Jatin Chowdhury
+Morphology | Frequency Domain | almostEric with JerrySV, Jatin Chowdhury
+Chronoblob2 | Alright Devices | Alright Devices
+T-Wrex | Alright Devices | Alright Devices
+Zzzorb | Alright Devices | Alright Devices
+Drums - Claps | Autodafe - DrumKit | Animated Circuits
+Drums - Closed Hats | Autodafe - DrumKit | Animated Circuits
+Drums - Cymbals | Autodafe - DrumKit | Animated Circuits
+Drums - HiHat Open | Autodafe - DrumKit | Animated Circuits
+Drums - Kick | Autodafe - DrumKit | Animated Circuits
+Drums - Mixer | Autodafe - DrumKit | Animated Circuits
+Drums - Ride | Autodafe - DrumKit | Animated Circuits
+Drums - Rim/Claves | Autodafe - DrumKit | Animated Circuits
+Drums - Snare | Autodafe - DrumKit | Animated Circuits
+[DR]UMSAMPLER | Autodafe - REDs FREE | Animated Circuits
+[H]ATS | Autodafe - REDs FREE | Animated Circuits
+[K]ICK | Autodafe - REDs FREE | Animated Circuits
+CO[S]INE | Autodafe - REDs FREE | Animated Circuits
+S[Q]UARE | Autodafe - REDs FREE | Animated Circuits
+TRES[AM]IGOS | Autodafe - REDs FREE | Animated Circuits
+Bit Crusher | Autodafe | Autodafe
+BPM Clock | Autodafe | Autodafe
+Chorus | Autodafe | Autodafe
+Clock Divider | Autodafe | Autodafe
+Fixed Filter | Autodafe | Autodafe
+FoldBack Distortion | Autodafe | Autodafe
+Formant Filter | Autodafe | Autodafe
+Keyboard | Autodafe | Autodafe
+LFO | Autodafe | Autodafe
+MultiMode Filter | Autodafe | Autodafe
+Multiple 1x8 | Autodafe | Autodafe
+Multiple 2x8 | Autodafe | Autodafe
+Phaser | Autodafe | Autodafe
+Reverb | Autodafe | Autodafe
+SEQ16 | Autodafe | Autodafe
+SEQ8 | Autodafe | Autodafe
+TriggerSeq | Autodafe | Autodafe
+XFX Grunge | XFX Distortion Pack | Blamsoft
+XFX Overdrive | XFX Distortion Pack | Blamsoft
+XFX Tube | XFX Distortion Pack | Blamsoft
+XFX F-35 | XFX F-35 | Blamsoft
+XFX Reverb | XFX Reverb | Blamsoft
+XFX Wave | XFX Wave | Blamsoft
+Perspex | Crystal Palace | David Peterson
+QuadPercs | OhmerPrems Free | Dominique Camus
+TMNT | DanTModules | dtilley
+Wavulike | DanTModules | dtilley
+Pitch and Envelope Follower | Entrian Free | Entrian Solutions Ltd
+Player: Drummer | Entrian Free | Entrian Solutions Ltd
+Player: Melody | Entrian Free | Entrian Solutions Ltd
+Player: Timeline | Entrian Free | Entrian Solutions Ltd
+BlackOctasource | Erica | Erica
+BlackWaveTableVCO | Erica | Erica
+FusionDelay | Erica | Erica
+PicoDrums | Erica | Erica
+Stereo Mixer | Mixers | Hora
+Stereo Mixer 8 | Mixers | Hora
+StereoMixer 16 | Mixers | Hora
+quadraLFO | Modulations Free | Hora
+PCM Drum | PCM Drums free | Hora
+Brigade | Processors Free | Hora
+Delay | Processors Free | Hora
+Envelope Follower | Processors Free | Hora
+Vacuumba | Processors Free | Hora
+Deep | Treasure Free | Hora
+Frequency Divider | Treasure Free | Hora
+Hi Hat | Treasure Free | Hora
+Snare Drum | Treasure Free | Hora
+Soft Bell | Treasure Free | Hora
+Amplitude Free | VCO-VCF-VCA Free | Hora
+Detour | VCO-VCF-VCA Free | Hora
+[2]f | Instruo | Instruō
+athrú | Instruo | Instruō
+cèis | Instruo | Instruō
+Cš-L | Instruo | Instruō
+harmonàig | Instruo | Instruō
+I-ō47 | Instruo | Instruō
+lìon | Instruo | Instruō
+øchd | Instruo | Instruō
+saïch | Instruo | Instruō
+tágh | Instruo | Instruō
+tàin | Instruo | Instruō
+tanh[3] | Instruo | Instruō
+tòna | Instruo | Instruō
+tràigh | Instruo | Instruō
+troika | Instruo | Instruō
+Tš-L | Instruo | Instruō
+vincâ | Instruo | Instruō
+ALT | NANO Modules | Jorge Gutierrez
+BLANK 12Hp | NANO Modules | Jorge Gutierrez
+BLANK 2Hp | NANO Modules | Jorge Gutierrez
+BLANK 4Hp | NANO Modules | Jorge Gutierrez
+BLANK 6Hp | NANO Modules | Jorge Gutierrez
+BLANK 8Hp | NANO Modules | Jorge Gutierrez
+FONT | NANO Modules | Jorge Gutierrez
+MAR | NANO Modules | Jorge Gutierrez
+ONA | NANO Modules | Jorge Gutierrez
+QUART | NANO Modules | Jorge Gutierrez
+Blank panel | Patch & Tweak | Kim Bjørn
+C. Barbieri blank | Patch & Tweak | Kim Bjørn
+C. Benders blank | Patch & Tweak | Kim Bjørn
+L. Starlight blank | Patch & Tweak | Kim Bjørn
+R. Rimbaud blank | Patch & Tweak | Kim Bjørn
+Basal (Free) | Vult Modules Free | Leonardo Laguna Ruiz
+Blank: 12 HP (Free) | Vult Modules Free | Leonardo Laguna Ruiz
+Blank: 3 HP (Free) | Vult Modules Free | Leonardo Laguna Ruiz
+Blank: 6 HP (Free) | Vult Modules Free | Leonardo Laguna Ruiz
+Bleak (Free) | Vult Modules Free | Leonardo Laguna Ruiz
+Boomstick (Free) | Vult Modules Free | Leonardo Laguna Ruiz
+Bypass (Free) | Vult Modules Free | Leonardo Laguna Ruiz
+Caudal (Free) | Vult Modules Free | Leonardo Laguna Ruiz
+Debriatus (Free) | Vult Modules Free | Leonardo Laguna Ruiz
+Decline (Free) | Vult Modules Free | Leonardo Laguna Ruiz
+Disjoint (Free) | Vult Modules Free | Leonardo Laguna Ruiz
+Flux (Free) | Vult Modules Free | Leonardo Laguna Ruiz
+Julste (Free) | Vult Modules Free | Leonardo Laguna Ruiz
+Knobs (Free) | Vult Modules Free | Leonardo Laguna Ruiz
+Lateralus (Free) | Vult Modules Free | Leonardo Laguna Ruiz
+Leakage (Free) | Vult Modules Free | Leonardo Laguna Ruiz
+Nopskate (Free) | Vult Modules Free | Leonardo Laguna Ruiz
+Punch | Vult Modules Free | Leonardo Laguna Ruiz
+Rescomb (Free) | Vult Modules Free | Leonardo Laguna Ruiz
+Send (Free) | Vult Modules Free | Leonardo Laguna Ruiz
+Slap (Free) | Vult Modules Free | Leonardo Laguna Ruiz
+Spank (Free) | Vult Modules Free | Leonardo Laguna Ruiz
+Splie (Free) | Vult Modules Free | Leonardo Laguna Ruiz
+Stabile (Free) | Vult Modules Free | Leonardo Laguna Ruiz
+Tangents (Free) | Vult Modules Free | Leonardo Laguna Ruiz
+Tohe (Free) | Vult Modules Free | Leonardo Laguna Ruiz
+Trummor (Free) | Vult Modules Free | Leonardo Laguna Ruiz
+Trummor 2 (Free) | Vult Modules Free | Leonardo Laguna Ruiz
+Unstabile (Free) | Vult Modules Free | Leonardo Laguna Ruiz
+Vessek (Free) | Vult Modules Free | Leonardo Laguna Ruiz
+Vultari (Free) | Vult Modules Free | Leonardo Laguna Ruiz
+5 Channel Mixing Amp | LindenbergResearch | Lindenberg Research
+Alma 24dB/oct ladder filter | LindenbergResearch | Lindenberg Research
+Big Blankpanel | LindenbergResearch | Lindenberg Research
+Blank: Logo | LindenbergResearch | Lindenberg Research
+Blank: Wood-Panel | LindenbergResearch | Lindenberg Research
+Blankpanel Multiple | LindenbergResearch | Lindenberg Research
+Compact Woldemar analog VCO | LindenbergResearch | Lindenberg Research
+Laika Diode-Ladder Filter | LindenbergResearch | Lindenberg Research
+Neo Filter | LindenbergResearch | Lindenberg Research
+NO!ZER Probability Emitter | LindenbergResearch | Lindenberg Research
+ReShaper wavefolder | LindenbergResearch | Lindenberg Research
+Sangster BBD Analog Delay | LindenbergResearch | Lindenberg Research
+Simple lowpass filter | LindenbergResearch | Lindenberg Research
+Stereo via polyphonic tool | LindenbergResearch | Lindenberg Research
+Valerie MS20 filter | LindenbergResearch | Lindenberg Research
+Vampyr type35 VCF | LindenbergResearch | Lindenberg Research
+Voltage Controlled Signal Spread | LindenbergResearch | Lindenberg Research
+Westcoast Complex Shaper | LindenbergResearch | Lindenberg Research
+Woldemar analog VCO | LindenbergResearch | Lindenberg Research
+Spiro | MH | M. Terry Hunter
+Dual 3 Channel Mixer | manikk Free Modules | manikk
+Dual Active Multiple | manikk Free Modules | manikk
+MASH | manikk Free Modules | manikk
+Outbreak Link | manikk Free Modules | manikk
+SHMIX | manikk Free Modules | manikk
+ASSprdr | Mockba Modular Tools | Mockba the Borg
+SHEight | Mockba Modular Tools | Mockba the Borg
+SMExpL | Mockba Modular Tools | Mockba the Borg
+SMExpR | Mockba Modular Tools | Mockba the Borg
+SMMix | Mockba Modular Tools | Mockba the Borg
+TheCBlocker | Mockba Modular Tools | Mockba the Borg
+Tuube | Mockba Modular Tools | Mockba the Borg
+Amp | Autinn | Nikolai V. Chr.
+Bass | Autinn | Nikolai V. Chr.
+Conv | Autinn | Nikolai V. Chr.
+DC | Autinn | Nikolai V. Chr.
+Deadband | Autinn | Nikolai V. Chr.
+Digi | Autinn | Nikolai V. Chr.
+Flopper | Autinn | Nikolai V. Chr.
+Flora | Autinn | Nikolai V. Chr.
+Jette | Autinn | Nikolai V. Chr.
+Mera | Autinn | Nikolai V. Chr.
+Oxcart | Autinn | Nikolai V. Chr.
+Saw | Autinn | Nikolai V. Chr.
+Sjip | Autinn | Nikolai V. Chr.
+Square | Autinn | Nikolai V. Chr.
+Vibrato | Autinn | Nikolai V. Chr.
+Vxy | Autinn | Nikolai V. Chr.
+Zod | Autinn | Nikolai V. Chr.
+Electric Ensemble | FLAG Free | Nils Jonas Norberg
+Tap Dancer | FLAG Free | Nils Jonas Norberg
+02NAGOL UN-logger | NYSTHI | NYSTHI
+1 channel Recorder | NYSTHI | NYSTHI
+208 5 steps sequencer | NYSTHI | NYSTHI
+208 envelope | NYSTHI | NYSTHI
+208 LPG | NYSTHI | NYSTHI
+208 pulser | NYSTHI | NYSTHI
+208 random + inverter | NYSTHI | NYSTHI
+4/8 MultiTrack Recorder | NYSTHI | NYSTHI
+4Hands | NYSTHI | NYSTHI
+8 AD | NYSTHI | NYSTHI
+Ambuance Reverb | NYSTHI | NYSTHI
+AttackDecay AD | NYSTHI | NYSTHI
+AttackSustainRelease16 | NYSTHI | NYSTHI
+AttackSustainRelease4 | NYSTHI | NYSTHI
+AttackSustainRelease8 | NYSTHI | NYSTHI
+AutoFader | NYSTHI | NYSTHI
+BIGBUTTON | NYSTHI | NYSTHI
+BIGNUMBER | NYSTHI | NYSTHI
+Bitshifter BOH!NGLER | NYSTHI | NYSTHI
+Bivio | NYSTHI | NYSTHI
+Bridges | NYSTHI | NYSTHI
+BZ-ENVELOPE | NYSTHI | NYSTHI
+BZ-MAPPER | NYSTHI | NYSTHI
+BZ-XPAND | NYSTHI | NYSTHI
+BZ-XPANDXPAND | NYSTHI | NYSTHI
+ClockableDelay | NYSTHI | NYSTHI
+ClockMultiplier | NYSTHI | NYSTHI
+complexSimpler Sampler | NYSTHI | NYSTHI
+confusingSimpler | NYSTHI | NYSTHI
+ConstAddMult | NYSTHI | NYSTHI
+CONVOLVZILLA reverb | NYSTHI | NYSTHI
+DeepNote | NYSTHI | NYSTHI
+DelayAttackHoldDecay DAHD | NYSTHI | NYSTHI
+Dica33 303 filter | NYSTHI | NYSTHI
+DissonantVerb: Plate Reverb | NYSTHI | NYSTHI
+DOPPLAB Doppler simulator | NYSTHI | NYSTHI
+Dual VU Meter with VCA | NYSTHI | NYSTHI
+DualFeedbackEcho | NYSTHI | NYSTHI
+DualSignalDelayer Dual Signal Delay | NYSTHI | NYSTHI
+DX7Envelope | NYSTHI | NYSTHI
+DYNAMO | NYSTHI | NYSTHI
+ELSKER | NYSTHI | NYSTHI
+EnvelopeFollower Envelope Follower | NYSTHI | NYSTHI
+EqualDivisionQuantizer | NYSTHI | NYSTHI
+ETCHASKETCHOSCOPE | NYSTHI | NYSTHI
+ExpiredTime | NYSTHI | NYSTHI
+FixedVoltageSource | NYSTHI | NYSTHI
+Flipper | NYSTHI | NYSTHI
+GateTrigMerger | NYSTHI | NYSTHI
+GranTunismo | NYSTHI | NYSTHI
+GraphicMeter | NYSTHI | NYSTHI
+HiVerb Reverb | NYSTHI | NYSTHI
+HotTuna TUNER | NYSTHI | NYSTHI
+Interleaver | NYSTHI | NYSTHI
+Janneker | NYSTHI | NYSTHI
+JannekerTimed | NYSTHI | NYSTHI
+JIRAJIRAECHO | NYSTHI | NYSTHI
+Jooper 8 channel | NYSTHI | NYSTHI
+LFOMultiPhase | NYSTHI | NYSTHI
+LFOMultiPhase2 | NYSTHI | NYSTHI
+LOGAN logger | NYSTHI | NYSTHI
+LOGAN20 logger | NYSTHI | NYSTHI
+Logic AND, OR, XOR, NOT | NYSTHI | NYSTHI
+MagisterFuzz | NYSTHI | NYSTHI
+metaAARDVARK | NYSTHI | NYSTHI
+MicrotonalHostHelper | NYSTHI | NYSTHI
+mix16 | NYSTHI | NYSTHI
+mix4 | NYSTHI | NYSTHI
+mix8 | NYSTHI | NYSTHI
+Model277 Buchla 277 imitation | NYSTHI | NYSTHI
+MultiVoltimetro | NYSTHI | NYSTHI
+MusicalBox | NYSTHI | NYSTHI
+MusicalBox2 | NYSTHI | NYSTHI
+MVerb Reverb | NYSTHI | NYSTHI
+NYECHOEcoeco | NYSTHI | NYSTHI
+NYSTHIOMETER | NYSTHI | NYSTHI
+Pepper | NYSTHI | NYSTHI
+Phasor | NYSTHI | NYSTHI
+Pitch2Voltage | NYSTHI | NYSTHI
+PlateVerb: Plate Reverb | NYSTHI | NYSTHI
+PolyAttackDecay Polyphonic AD | NYSTHI | NYSTHI
+PolyAttackDecaySustainRelease PolyADSR | NYSTHI | NYSTHI
+PolyDelayAttackHoldDecay PolyDAHD | NYSTHI | NYSTHI
+Polyphonic LPG | NYSTHI | NYSTHI
+Polyphonic Recorder | NYSTHI | NYSTHI
+PolyRecorder64 64 tracks | NYSTHI | NYSTHI
+PolySevenSeas | NYSTHI | NYSTHI
+Programmer | NYSTHI | NYSTHI
+Quad DC Block | NYSTHI | NYSTHI
+QuadPanner | NYSTHI | NYSTHI
+QuadSimpler | NYSTHI | NYSTHI
+QuadSimplerSlicerQuantizer | NYSTHI | NYSTHI
+Ratchet | NYSTHI | NYSTHI
+RodentV2 | NYSTHI | NYSTHI
+RXG100ChanA | NYSTHI | NYSTHI
+RXG100ChanB | NYSTHI | NYSTHI
+SAM | NYSTHI | NYSTHI
+ScalaQuantizer | NYSTHI | NYSTHI
+Scale and Offset | NYSTHI | NYSTHI
+SevenSeas | NYSTHI | NYSTHI
+SimplerTapeControl | NYSTHI | NYSTHI
+Simpliciter | NYSTHI | NYSTHI
+Single Slim VU Meter | NYSTHI | NYSTHI
+Single VU Meter | NYSTHI | NYSTHI
+SmashMaster | NYSTHI | NYSTHI
+SOUUtils | NYSTHI | NYSTHI
+SoyModelSOU | NYSTHI | NYSTHI
+Spectre | NYSTHI | NYSTHI
+SQUONK sequencer | NYSTHI | NYSTHI
+Stereo Chorus and Tremolo | NYSTHI | NYSTHI
+Stereo Recorder | NYSTHI | NYSTHI
+Stereo Recorder vers 2 | NYSTHI | NYSTHI
+StereoChorus Chorus | NYSTHI | NYSTHI
+StereoPhaser Phaser | NYSTHI | NYSTHI
+StereoPhaser2 phaser | NYSTHI | NYSTHI
+STKPitchShifter | NYSTHI | NYSTHI
+Strummer | NYSTHI | NYSTHI
+Surveillance | NYSTHI | NYSTHI
+Sussudio | NYSTHI | NYSTHI
+SYNTHIKAT | NYSTHI | NYSTHI
+TheCage | NYSTHI | NYSTHI
+TIMEX | NYSTHI | NYSTHI
+TUNATHOR | NYSTHI | NYSTHI
+TwistedMVerb Reverb | NYSTHI | NYSTHI
+TZEN Envelope | NYSTHI | NYSTHI
+TZMX FM Operators mixers | NYSTHI | NYSTHI
+TZOP | NYSTHI | NYSTHI
+TZVU VU-meter | NYSTHI | NYSTHI
+UNNYSTHIPLEASURESGRAPHER | NYSTHI | NYSTHI
+VectorMixer | NYSTHI | NYSTHI
+WORMHOLIZER | NYSTHI | NYSTHI
+XattoDelayer | NYSTHI | NYSTHI
+YYdisplay | NYSTHI | NYSTHI
+µDELAY | NYSTHI | NYSTHI
+µENVELOPE | NYSTHI | NYSTHI
+µMIXER | NYSTHI | NYSTHI
+µMIXER2 | NYSTHI | NYSTHI
+µOPERATOR | NYSTHI | NYSTHI
+µSEQUENCER1 | NYSTHI | NYSTHI
+µSEQUENCER2 | NYSTHI | NYSTHI
+µSLEW | NYSTHI | NYSTHI
+Clapper | Clapper | Robotic Bean
+Tilter | Tilter | Robotic Bean
+Audio-16 | Turing Machine + Blank | Stellare Modular
+Audio-8 | Turing Machine + Blank | Stellare Modular
+Blank | Turing Machine + Blank | Stellare Modular
+Blank Panel | Turing Machine + Blank | Stellare Modular
+Core by VCV  | Turing Machine + Blank | Stellare Modular
+CV-CC | Turing Machine + Blank | Stellare Modular
+CV-Gate | Turing Machine + Blank | Stellare Modular
+CV-MIDI | Turing Machine + Blank | Stellare Modular
+MIDI-CC | Turing Machine + Blank | Stellare Modular
+MIDI-CV | Turing Machine + Blank | Stellare Modular
+MIDI-Gate | Turing Machine + Blank | Stellare Modular
+MIDI-Map | Turing Machine + Blank | Stellare Modular
+Notes | Turing Machine + Blank | Stellare Modular
+Turing Machine | Turing Machine + Blank | Stellare Modular
+Bias | Personal Modules | SV Modular
+Break | Personal Modules | SV Modular
+Chrono | Personal Modules | SV Modular
+Eq | Personal Modules | SV Modular
+MultiPan | Personal Modules | SV Modular
+VCA | Personal Modules | SV Modular
+VCO | Personal Modules | SV Modular
+4-Pole | Synthetic FX Free | SV Modular
+Chorus | Synthetic FX Free | SV Modular
+Comb | Synthetic FX Free | SV Modular
+Rez | Synthetic FX Free | SV Modular
+State | Synthetic FX Free | SV Modular
+Algorhythm | Grayscale | VCV
+Binary | Grayscale | VCV
+Binary² | Grayscale | VCV
+Permutation (12hp) | Grayscale | VCV
+Permutation (18hp) | Grayscale | VCV
+Permutation (6hp) | Grayscale | VCV
+Supercell | Grayscale | VCV
+Variant | Grayscale | VCV
 
 4. Modules in library, premium  
-TODO
 
 Module | Plugin | Developer | Polyphonic?
 -------|--------|-----------|-------------

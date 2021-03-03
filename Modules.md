@@ -32,3 +32,12 @@ Hilbert  | [Meromorph](https://github.com/jdstmporter/VCV-Plugins) | jdstmporter
 Kicker | [Meromorph](https://github.com/jdstmporter/VCV-Plugins) | jdstmporter | Y | Y | N
 Wavelet | [Meromorph](https://github.com/jdstmporter/VCV-Plugins) | jdstmporter | Y | Y | N
 Windy | [Meromorph](https://github.com/jdstmporter/VCV-Plugins) | jdstmporter | Y | Y | N
+Bezosc | [Moaneschien](https://github.com/Moaneschien/4rack) | Moaneschien | Y | Y | N
+Ramp | [Moaneschien](https://github.com/Moaneschien/4rack) | Moaneschien | Y | Y | N
+rndbezosc | [Moaneschien](https://github.com/Moaneschien/4rack) | Moaneschien | Y | Y | N
+earthsea | [monome](https://github.com/Dewb/monome-rack) | Dewb | Y | N (mac, win) Y (lin) | N
+grid 128 | [monome](https://github.com/Dewb/monome-rack) | Dewb | Y | N (mac, win) Y (lin) | N
+grid 64 | [monome](https://github.com/Dewb/monome-rack) | Dewb | Y | N (mac, win) Y (lin) | N
+meadowphysics | [monome](https://github.com/Dewb/monome-rack) | Dewb | Y | N (mac, win) Y (lin) | N
+teletype | [monome](https://github.com/Dewb/monome-rack) | Dewb | Y | N (mac, win) Y (lin) | N
+white whale | [monome](https://github.com/Dewb/monome-rack) | Dewb | Y | N (mac, win) Y (lin) | N

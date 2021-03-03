@@ -42,16 +42,16 @@ deinde | [forsitan modulare](https://github.com/gosub/forsitan-modulare) | gosub
 interea | [forsitan modulare](https://github.com/gosub/forsitan-modulare) | gosub | Y | Y | N
 pavo | [forsitan modulare](https://github.com/gosub/forsitan-modulare) | gosub | Y | Y | Y
 Gauss | [gweltou](https://github.com/gweltou/VCVRack_modules) | gweltou | Y | Y* build fails | ?
-VC4 | [KlirrFactory](https://klirrfactory.com/) | Y* registration required | N | N
-VC8 | [KlirrFactory](https://klirrfactory.com/) | Y* registration required | N | N
-VCMaster | [KlirrFactory](https://klirrfactory.com/) | Y* registration required | N | N
-AUX Sends | [KlirrFactory](https://klirrfactory.com/) | Y* registration required | N | N
-VC AUX Sends | [KlirrFactory](https://klirrfactory.com/) | Y* registration required | N | N
-Minus 12 dB | [KlirrFactory](https://klirrfactory.com/) | Y* registration required | N | N
-Clock Multiplier | [KlirrFactory](https://klirrfactory.com/) | Y* registration required | N | N
-The Clock | [KlirrFactory](https://klirrfactory.com/) | Y* registration required | N | N
-Panel | [KlirrFactory](https://klirrfactory.com/) | Y* registration required | N | N
-Portland Weather KF | [KlirrFactory](https://klirrfactory.com/) | Y* registration required | N | N
+VC4 | [KlirrFactory](https://klirrfactory.com/) | Klirr Factory | Y* registration required | N | N
+VC8 | [KlirrFactory](https://klirrfactory.com/) | Klirr Factory | Y* registration required | N | N
+VCMaster | [KlirrFactory](https://klirrfactory.com/) | Klirr Factory | Y* registration required | N | N
+AUX Sends | [KlirrFactory](https://klirrfactory.com/) | Klirr Factory | Y* registration required | N | N
+VC AUX Sends | [KlirrFactory](https://klirrfactory.com/) | Klirr Factory | Y* registration required | N | N
+Minus 12 dB | [KlirrFactory](https://klirrfactory.com/) | Klirr Factory | Y* registration required | N | N
+Clock Multiplier | [KlirrFactory](https://klirrfactory.com/) | Klirr Factory | Y* registration required | N | N
+The Clock | [KlirrFactory](https://klirrfactory.com/) | Klirr Factory | Y* registration required | N | N
+Panel | [KlirrFactory](https://klirrfactory.com/) | Klirr Factory | Y* registration required | N | N
+Portland Weather KF | [KlirrFactory](https://klirrfactory.com/) | Klirr Factory | Y* registration required | N | N
 Atan | [Lick Audio](https://github.com/heuermh/LickAudio) | heuermh | Y | N | N
 Fabs | [Lick Audio](https://github.com/heuermh/LickAudio) | heuermh | Y | N | N
 Tanh | [Lick Audio](https://github.com/heuermh/LickAudio) | heuermh | Y | N | N

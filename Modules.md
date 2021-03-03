@@ -18,3 +18,17 @@ ADSR |[AtomicHorse](https://github.com/AtomicHorse-Modules)| animeslave | Y | Y 
 Envelope |[AtomicHorse](https://github.com/AtomicHorse-Modules)| animeslave | Y | Y | Y
 LFO |[AtomicHorse](https://github.com/AtomicHorse-Modules)| animeslave | Y | Y | Y
 VCO |[AtomicHorse](https://github.com/AtomicHorse-Modules)| animeslave | Y | Y | Y
+Env | [Collide](https://github.com/yilin-zhang/CollideModules) | yilin-zhang | Y | Y | N
+Follow | [Collide](https://github.com/yilin-zhang/CollideModules) | yilin-zhang | Y | Y | N
+Pan | [Collide](https://github.com/yilin-zhang/CollideModules) | yilin-zhang | Y | Y | N
+Shuf | [Collide](https://github.com/yilin-zhang/CollideModules) | yilin-zhang | Y | Y | N
+Atan | [Lick Audio](https://github.com/heuermh/LickAudio) | heuermh | Y | N | N
+Fabs | [Lick Audio](https://github.com/heuermh/LickAudio) | heuermh | Y | N | N
+Tanh | [Lick Audio](https://github.com/heuermh/LickAudio) | heuermh | Y | N | N
+Tick | [Lick Audio](https://github.com/heuermh/LickAudio) | heuermh | Y | N | N
+Chaos | [Loco](https://github.com/perky/LocoVCVModules) | perky | Y | N | N
+Tex | [Loco](https://github.com/perky/LocoVCVModules) | perky | Y | N | Y
+Hilbert  | [Meromorph](https://github.com/jdstmporter/VCV-Plugins) | jdstmporter | Y | Y | N
+Kicker | [Meromorph](https://github.com/jdstmporter/VCV-Plugins) | jdstmporter | Y | Y | N
+Wavelet | [Meromorph](https://github.com/jdstmporter/VCV-Plugins) | jdstmporter | Y | Y | N
+Windy | [Meromorph](https://github.com/jdstmporter/VCV-Plugins) | jdstmporter | Y | Y | N

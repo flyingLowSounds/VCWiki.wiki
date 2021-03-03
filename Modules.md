@@ -1243,8 +1243,8 @@ Teleport Out | Little Utils | Márton Gunyhó
 Array | PdArray | Márton Gunyhó
 Miniramp | PdArray | Márton Gunyhó
 Ministep | PdArray | Márton Gunyhó
-0.0472222222222222 | Bogaudio | Matt Demanett
-0.334027777777778 | Bogaudio | Matt Demanett
+1:8 | Bogaudio | Matt Demanett
+8:1 | Bogaudio | Matt Demanett
 4FO | Bogaudio | Matt Demanett
 4MAN | Bogaudio | Matt Demanett
 8FO | Bogaudio | Matt Demanett

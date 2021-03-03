@@ -15,7 +15,7 @@ turns out the lights
 ## custom blank (computerscare)
 loads a pic (png, jpeg, bmp, or gif)
 
-## cable palette (count module) / wire manager (stoermelder)
+## cable palette (count modula) / wire manager (stoermelder)
 adds or edits the colors of cables
 
 ## min max (jw)

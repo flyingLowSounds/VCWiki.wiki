@@ -35,9 +35,20 @@ Windy | [Meromorph](https://github.com/jdstmporter/VCV-Plugins) | jdstmporter | 
 Bezosc | [Moaneschien](https://github.com/Moaneschien/4rack) | Moaneschien | Y | Y | N
 Ramp | [Moaneschien](https://github.com/Moaneschien/4rack) | Moaneschien | Y | Y | N
 rndbezosc | [Moaneschien](https://github.com/Moaneschien/4rack) | Moaneschien | Y | Y | N
-earthsea | [monome](https://github.com/Dewb/monome-rack) | Dewb | Y | N (mac, win) Y (lin) | N
-grid 128 | [monome](https://github.com/Dewb/monome-rack) | Dewb | Y | N (mac, win) Y (lin) | N
-grid 64 | [monome](https://github.com/Dewb/monome-rack) | Dewb | Y | N (mac, win) Y (lin) | N
-meadowphysics | [monome](https://github.com/Dewb/monome-rack) | Dewb | Y | N (mac, win) Y (lin) | N
-teletype | [monome](https://github.com/Dewb/monome-rack) | Dewb | Y | N (mac, win) Y (lin) | N
-white whale | [monome](https://github.com/Dewb/monome-rack) | Dewb | Y | N (mac, win) Y (lin) | N
+earthsea | [monome](https://github.com/Dewb/monome-rack) | Dewb | Y | N (mac, win)  Y (lin) | N
+grid 128 | [monome](https://github.com/Dewb/monome-rack) | Dewb | Y | N (mac, win)  Y (lin) | N
+grid 64 | [monome](https://github.com/Dewb/monome-rack) | Dewb | Y | N (mac, win)  Y (lin) | N
+meadowphysics | [monome](https://github.com/Dewb/monome-rack) | Dewb | Y | N (mac, win)  Y (lin) | N
+teletype | [monome](https://github.com/Dewb/monome-rack) | Dewb | Y | N (mac, win)  Y (lin) | N
+white whale | [monome](https://github.com/Dewb/monome-rack) | Dewb | Y | N (mac, win)  Y (lin) | N
+AtenuSight | [Paralis Modular](https://github.com/PaeiChe/Paralis-Modular) | PaeiChe | Y | N (mac, win)  Y (lin) | N
+Mini Modal Synthesizer | [Paralis Modular](https://github.com/PaeiChe/Paralis-Modular) | PaeiChe | Y | N (mac, win)  Y (lin) | N
+Stiks | [Paralis Modular](https://github.com/PaeiChe/Paralis-Modular) | PaeiChe | Y | N (mac, win)  Y (lin) | N
+Zzzh | [Paralis Modular](https://github.com/PaeiChe/Paralis-Modular) | PaeiChe | Y | N (mac, win)  Y (lin) | N
+Blooper | [RobRichards](https://github.com/rhrhunter/vcv-robrichards) | rhrhunter | Y | Y | N
+Darkworld | [RobRichards](https://github.com/rhrhunter/vcv-robrichards) | rhrhunter | Y | Y | N
+Generation Loss | [RobRichards](https://github.com/rhrhunter/vcv-robrichards) | rhrhunter | Y | Y | N
+M O O D | [RobRichards](https://github.com/rhrhunter/vcv-robrichards) | rhrhunter | Y | Y | N
+MkII Automatone | [RobRichards](https://github.com/rhrhunter/vcv-robrichards) | rhrhunter | Y | Y | N
+Thermae | [RobRichards](https://github.com/rhrhunter/vcv-robrichards) | rhrhunter | Y | Y | N
+Warped Vinyl Hifi | [RobRichards](https://github.com/rhrhunter/vcv-robrichards) | rhrhunter | Y | Y | N

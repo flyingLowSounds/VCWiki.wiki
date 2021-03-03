@@ -194,13 +194,13 @@ Attenuverter | Count Modula | Adam Verspaget
 Basic 8 Step Sequencer | Count Modula | Adam Verspaget
 Binary Comparator | Count Modula | Adam Verspaget
 Binary Sequencer | Count Modula | Adam Verspaget
-Blank Panel - 12HP | Count Modula | Adam Verspaget
-Blank Panel - 16HP | Count Modula | Adam Verspaget
-Blank Panel - 20HP | Count Modula | Adam Verspaget
-Blank Panel - 24HP | Count Modula | Adam Verspaget
-Blank Panel - 2HP | Count Modula | Adam Verspaget
-Blank Panel - 4HP | Count Modula | Adam Verspaget
-Blank Panel - 8HP | Count Modula | Adam Verspaget
+Blank Panel 12HP | Count Modula | Adam Verspaget
+Blank Panel 16HP | Count Modula | Adam Verspaget
+Blank Panel 20HP | Count Modula | Adam Verspaget
+Blank Panel 24HP | Count Modula | Adam Verspaget
+Blank Panel 2HP | Count Modula | Adam Verspaget
+Blank Panel 4HP | Count Modula | Adam Verspaget
+Blank Panel 8HP | Count Modula | Adam Verspaget
 Boolean AND Gate | Count Modula | Adam Verspaget
 Boolean OR Gate | Count Modula | Adam Verspaget
 Boolean VC Inverter | Count Modula | Adam Verspaget
@@ -257,7 +257,6 @@ Polyphonic Min/Max | Count Modula | Adam Verspaget
 Polyphonic Mute | Count Modula | Adam Verspaget
 Polyphonic VC Polarizer | Count Modula | Adam Verspaget
 Polyphonic Voltage Controlled Switch | Count Modula | Adam Verspaget
-Polyrhythmic Generator (Deprecated - Do Not Use) | Count Modula | Adam Verspaget
 Polyrhythmic Generator MkII | Count Modula | Adam Verspaget
 Rectifier | Count Modula | Adam Verspaget
 Right Hand Rack Ear | Count Modula | Adam Verspaget
@@ -282,7 +281,6 @@ Tapped Gate Delay | Count Modula | Adam Verspaget
 Trigger Sequencer (16 Step) | Count Modula | Adam Verspaget
 Trigger Sequencer (8 Step) | Count Modula | Adam Verspaget
 Trigger Sequencer Gate Expander | Count Modula | Adam Verspaget
-Voltage Controlled Frequency Divider (Deprecated - Do Not Use) | Count Modula | Adam Verspaget
 Voltage Controlled Frequency Divider MkII | Count Modula | Adam Verspaget
 Voltage Controlled Polarizer | Count Modula | Adam Verspaget
 Voltage Controlled Pulse Divider | Count Modula | Adam Verspaget
@@ -613,7 +611,6 @@ NG-112 | Submarine | carbon14
 NG-206 | Submarine | carbon14
 OA-103 | Submarine | carbon14
 OA-105 | Submarine | carbon14
-Obsolete | Submarine | carbon14
 OG-104 | Submarine | carbon14
 OG-106 | Submarine | carbon14
 OG-202 | Submarine | carbon14

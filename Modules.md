@@ -1,11 +1,11 @@
 This is a list of all known modules for use in vcv-rack.
 
-1. Modules not available in the library  
+## Modules not available in the library  
 Source: [News of the Rack 44/45 2020](https://github.com/the1andonlydrno/News-of-the-Rack/blob/master/newsoftherack444520english.pdf)
 
 These modules should be considered experimental and potentially unstable. Use at your own risk.
 
-v1-Compatible  
+### v1-Compatible  
 
 Module | Plugin | Developer | Free? | Build from Source? | Polyphonic?
 -------|--------|-----------|-------|--------------------|-------------
@@ -151,13 +151,13 @@ Vulcan | [TechTech Technologies](https://github.com/wlaub/vcv) | wlaub | Y | Y |
 mDAC | [TechTech Technologies](https://github.com/wlaub/vcv) | wlaub | Y | Y | N
 tonerig-modal | [tonerig](https://github.com/PelleJuul/Modal) | PelleJuul | Y | Y | N
 
-v0.6-only  
+### v0.6-only  
 TODO
 
 Module | Plugin | Developer | Free? | Build from Source? | Polyphonic?
 -------|--------|-----------|-------|--------------------|-------------
 
-2. Modules in library, free, open-source  
+## Modules in library, free, open-source  
 
 Module | Plugin | Developer | Polyphonic?
 -------|--------|-----------|-------------
@@ -989,16 +989,16 @@ PHASR | kocmoc | janne808
 SKF | kocmoc | janne808
 SVF | kocmoc | janne808
 TRG | kocmoc | janne808
-Blank Panel | 1HP | QuantalAudio | Jansen Price
-Blank Panel | 3HP | QuantalAudio | Jansen Price
-Blank Panel | 5HP | QuantalAudio | Jansen Price
-Buffered Mult | 2HP | QuantalAudio | Jansen Price
-Daisy Mix Channel | 2HP | QuantalAudio | Jansen Price
-Daisy Mix Master | 3HP | QuantalAudio | Jansen Price
-Daisy Mix Master | 3HP | QuantalAudio | Jansen Price
-Horsehair VCO | 7HP | QuantalAudio | Jansen Price
-Mixer 2 | Mono->Stereo | 5HP | QuantalAudio | Jansen Price
-Unity Mix | 2HP | QuantalAudio | Jansen Price
+Blank Panel 1HP | QuantalAudio | Jansen Price
+Blank Panel 3HP | QuantalAudio | Jansen Price
+Blank Panel 5HP | QuantalAudio | Jansen Price
+Buffered Mult 2HP | QuantalAudio | Jansen Price
+Daisy Mix Channel 2HP | QuantalAudio | Jansen Price
+Daisy Mix Master 3HP | QuantalAudio | Jansen Price
+Daisy Mix Master 3HP | QuantalAudio | Jansen Price
+Horsehair VCO 7HP | QuantalAudio | Jansen Price
+Mixer 2 Mono->Stereo 5HP | QuantalAudio | Jansen Price
+Unity Mix 2HP | QuantalAudio | Jansen Price
 ChowDer | ChowDSP | Jatin Chowdhury
 ChowFDN | ChowDSP | Jatin Chowdhury
 ChowModal | ChowDSP | Jatin Chowdhury
@@ -2017,7 +2017,7 @@ B (Effect Bypass) | Vitamin | Xavier Shay
 P (Pan) | Vitamin | Xavier Shay
 Palette | Atelier | Xenakios (Panel Design by Pyer)
 
-3. Modules in library, free, closed-source  
+## Modules in library, free, closed-source  
 
 Module | Plugin | Developer | Polyphonic?
 -------|--------|-----------|-------------
@@ -2393,7 +2393,7 @@ Permutation (6hp) | Grayscale | VCV
 Supercell | Grayscale | VCV
 Variant | Grayscale | VCV
 
-4. Modules in library, premium  
+## Modules in library, premium  
 
 Module | Plugin | Developer | Polyphonic?
 -------|--------|-----------|-------------

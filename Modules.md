@@ -46,12 +46,25 @@ VC4 | [KlirrFactory](https://klirrfactory.com/) | Klirr Factory | Y* registratio
 VC8 | [KlirrFactory](https://klirrfactory.com/) | Klirr Factory | Y* registration required | N | N
 VCMaster | [KlirrFactory](https://klirrfactory.com/) | Klirr Factory | Y* registration required | N | N
 AUX Sends | [KlirrFactory](https://klirrfactory.com/) | Klirr Factory | Y* registration required | N | N
-VC AUX Sends | [KlirrFactory](https://klirrfactory.com/) | Klirr Factory | Y* registration required | N | N
-Minus 12 dB | [KlirrFactory](https://klirrfactory.com/) | Klirr Factory | Y* registration required | N | N
+CV AUX Sends | [KlirrFactory](https://klirrfactory.com/) | Klirr Factory | Y* registration required | N | N
+-12 dB | [KlirrFactory](https://klirrfactory.com/) | Klirr Factory | Y* registration required | N | N
 Clock Multiplier | [KlirrFactory](https://klirrfactory.com/) | Klirr Factory | Y* registration required | N | N
 The Clock | [KlirrFactory](https://klirrfactory.com/) | Klirr Factory | Y* registration required | N | N
 Panel | [KlirrFactory](https://klirrfactory.com/) | Klirr Factory | Y* registration required | N | N
 Portland Weather KF | [KlirrFactory](https://klirrfactory.com/) | Klirr Factory | Y* registration required | N | N
+NoiseZillator | [KlirrFactory](https://klirrfactory.com/) | Klirr Factory | N | N | N
+OverDub | [KlirrFactory](https://klirrfactory.com/) | Klirr Factory | N | N | N
+Mr Q | [KlirrFactory](https://klirrfactory.com/) | Klirr Factory | N | N | N
+GrainOSC | [KlirrFactory](https://klirrfactory.com/) | Klirr Factory | N | N | N
+BitSEQ | [KlirrFactory](https://klirrfactory.com/) | Klirr Factory | N | N | N
+BitOSC | [KlirrFactory](https://klirrfactory.com/) | Klirr Factory | N | N | N
+MorphOSC | [KlirrFactory](https://klirrfactory.com/) | Klirr Factory | N | N | N
+MorphOSC 2 | [KlirrFactory](https://klirrfactory.com/) | Klirr Factory | N | N | N
+Garbage In | [KlirrFactory](https://klirrfactory.com/) | Klirr Factory | N | N | N
+Distroy | [KlirrFactory](https://klirrfactory.com/) | Klirr Factory | N | N | N
+Wonky | [KlirrFactory](https://klirrfactory.com/) | Klirr Factory | N | N | N
+VC8 Meters | [KlirrFactory](https://klirrfactory.com/) | Klirr Factory | N | N | N
+VCM Meters | [KlirrFactory](https://klirrfactory.com/) | Klirr Factory | N | N | N
 Atan | [Lick Audio](https://github.com/heuermh/LickAudio) | heuermh | Y | N | N
 Fabs | [Lick Audio](https://github.com/heuermh/LickAudio) | heuermh | Y | N | N
 Tanh | [Lick Audio](https://github.com/heuermh/LickAudio) | heuermh | Y | N | N

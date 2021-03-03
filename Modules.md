@@ -65,6 +65,13 @@ Distroy | [KlirrFactory](https://klirrfactory.com/) | Klirr Factory | N | N | N
 Wonky | [KlirrFactory](https://klirrfactory.com/) | Klirr Factory | N | N | N
 VC8 Meters | [KlirrFactory](https://klirrfactory.com/) | Klirr Factory | N | N | N
 VCM Meters | [KlirrFactory](https://klirrfactory.com/) | Klirr Factory | N | N | N
+OctaSampler | [KlirrFactory](https://klirrfactory.com/) | Klirr Factory | N | N | N
+WonkySEQ | [KlirrFactory](https://klirrfactory.com/) | Klirr Factory | N | N | N
+Wavemaker | [KlirrFactory](https://klirrfactory.com/) | Klirr Factory | N | N | N
+Control | [KlirrFactory](https://klirrfactory.com/) | Klirr Factory | N | N | N
+MuSe | [KlirrFactory](https://klirrfactory.com/) | Klirr Factory | N | N | N
+Sum | [KlirrFactory](https://klirrfactory.com/) | Klirr Factory | N | N | N
+Out | [KlirrFactory](https://klirrfactory.com/) | Klirr Factory | N | N | N
 Atan | [Lick Audio](https://github.com/heuermh/LickAudio) | heuermh | Y | N | N
 Fabs | [Lick Audio](https://github.com/heuermh/LickAudio) | heuermh | Y | N | N
 Tanh | [Lick Audio](https://github.com/heuermh/LickAudio) | heuermh | Y | N | N

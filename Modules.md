@@ -1108,7 +1108,6 @@ Noise | Nohmad | Joel Robichaud
 Strange Attractors | Nohmad | Joel Robichaud
 Arp 3.1 - Chord | Amalgamated Harmonics | John Hoar
 Arp 3.2 - Pattern | Amalgamated Harmonics | John Hoar
-Arpeggiator MkII (deprecated) | Amalgamated Harmonics | John Hoar
 Bombe | Amalgamated Harmonics | John Hoar
 D'acchord | Amalgamated Harmonics | John Hoar
 Fifths and Fourths | Amalgamated Harmonics | John Hoar
@@ -1121,7 +1120,6 @@ PolyProbe | Amalgamated Harmonics | John Hoar
 PolyScope | Amalgamated Harmonics | John Hoar
 PolyUtils | Amalgamated Harmonics | John Hoar
 PolyVolt | Amalgamated Harmonics | John Hoar
-Progress (deprecated) | Amalgamated Harmonics | John Hoar
 Progress MkII | Amalgamated Harmonics | John Hoar
 Ruckus | Amalgamated Harmonics | John Hoar
 Scale Quantizer (legacy) | Amalgamated Harmonics | John Hoar

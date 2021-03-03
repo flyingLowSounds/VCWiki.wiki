@@ -130,3 +130,27 @@ Sisyphus | [TechTech Technologies](https://github.com/wlaub/vcv) | wlaub | Y | Y
 Vulcan | [TechTech Technologies](https://github.com/wlaub/vcv) | wlaub | Y | Y | N
 mDAC | [TechTech Technologies](https://github.com/wlaub/vcv) | wlaub | Y | Y | N
 tonerig-modal | [tonerig](https://github.com/PelleJuul/Modal) | PelleJuul | Y | Y | N
+
+v0.6-only  
+TODO
+
+Module | Plugin | Developer | Free? | Build from Source? | Polyphonic?
+-------|--------|-----------|-------|--------------------|-------------
+
+2. Modules in library, free, open-source  
+TODO
+
+Module | Plugin | Developer | Free? | Build from Source? | Polyphonic?
+-------|--------|-----------|-------|--------------------|-------------
+
+3. Modules in library, free, closed-source  
+TODO
+
+Module | Plugin | Developer | Free? | Build from Source? | Polyphonic?
+-------|--------|-----------|-------|--------------------|-------------
+
+4. Modules in library, premium  
+TODO
+
+Module | Plugin | Developer | Free? | Build from Source? | Polyphonic?
+-------|--------|-----------|-------|--------------------|-------------

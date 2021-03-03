@@ -22,6 +22,36 @@ Env | [Collide](https://github.com/yilin-zhang/CollideModules) | yilin-zhang | Y
 Follow | [Collide](https://github.com/yilin-zhang/CollideModules) | yilin-zhang | Y | Y | N
 Pan | [Collide](https://github.com/yilin-zhang/CollideModules) | yilin-zhang | Y | Y | N
 Shuf | [Collide](https://github.com/yilin-zhang/CollideModules) | yilin-zhang | Y | Y | N
+Carrot Patch | [Friedrichs Audio](https://gumroad.com/friedrichsaudio) | Friedrichs Audio | N | N | Y
+Dark Alias | [Friedrichs Audio](https://gumroad.com/friedrichsaudio) | Friedrichs Audio | N | N | N
+East of Easel | [Friedrichs Audio](https://gumroad.com/friedrichsaudio) | Friedrichs Audio | N | N | Y
+Hot Bunny | [Friedrichs Audio](https://gumroad.com/friedrichsaudio) | Friedrichs Audio | N | N | Y
+Kill Joy | [Friedrichs Audio](https://gumroad.com/friedrichsaudio) | Friedrichs Audio | N | N | Y
+March Hare | [Friedrichs Audio](https://gumroad.com/friedrichsaudio) | Friedrichs Audio | N | N | Y
+Spikes | [Friedrichs Audio](https://gumroad.com/friedrichsaudio) | Friedrichs Audio | N | N | Y
+Splitting Hares | [Friedrichs Audio](https://gumroad.com/friedrichsaudio) | Friedrichs Audio | N | N | Y
+Duo MIDI-CV | [Delexander](https://github.com/anlexmatos/MIDI-Delexander) | anlexmatos | Y | N | Y
+Super MIDI 64 | [Delexander](https://github.com/anlexmatos/MIDI-Delexander) | anlexmatos | Y | N | Y
+Algomorph | [Delexander](https://github.com/anlexmatos/FM-Delexander) | anlexmatos | Y | N | Y 
+Algomorph Pocket | [Delexander](https://github.com/anlexmatos/FM-Delexander) | anlexmatos | Y | N | Y 
+Orion | [Diapason](https://github.com/gle-bellier/Diapason-modules) | gle-bellier | Y | Y | N
+QuantumLaunch | [DFYM](https://github.com/dplduffy/DFYM) | dplduffy | Y | Y | N
+alea | [forsitan modulare](https://github.com/gosub/forsitan-modulare) | gosub | Y | Y | N
+cumuli | [forsitan modulare](https://github.com/gosub/forsitan-modulare) | gosub | Y | Y | N
+deinde | [forsitan modulare](https://github.com/gosub/forsitan-modulare) | gosub | Y | Y | N
+interea | [forsitan modulare](https://github.com/gosub/forsitan-modulare) | gosub | Y | Y | N
+pavo | [forsitan modulare](https://github.com/gosub/forsitan-modulare) | gosub | Y | Y | Y
+Gauss | [gweltou](https://github.com/gweltou/VCVRack_modules) | gweltou | Y | Y* build fails | ?
+VC4 | [KlirrFactory](https://klirrfactory.com/) | Y* registration required | N | N
+VC8 | [KlirrFactory](https://klirrfactory.com/) | Y* registration required | N | N
+VCMaster | [KlirrFactory](https://klirrfactory.com/) | Y* registration required | N | N
+AUX Sends | [KlirrFactory](https://klirrfactory.com/) | Y* registration required | N | N
+VC AUX Sends | [KlirrFactory](https://klirrfactory.com/) | Y* registration required | N | N
+Minus 12 dB | [KlirrFactory](https://klirrfactory.com/) | Y* registration required | N | N
+Clock Multiplier | [KlirrFactory](https://klirrfactory.com/) | Y* registration required | N | N
+The Clock | [KlirrFactory](https://klirrfactory.com/) | Y* registration required | N | N
+Panel | [KlirrFactory](https://klirrfactory.com/) | Y* registration required | N | N
+Portland Weather KF | [KlirrFactory](https://klirrfactory.com/) | Y* registration required | N | N
 Atan | [Lick Audio](https://github.com/heuermh/LickAudio) | heuermh | Y | N | N
 Fabs | [Lick Audio](https://github.com/heuermh/LickAudio) | heuermh | Y | N | N
 Tanh | [Lick Audio](https://github.com/heuermh/LickAudio) | heuermh | Y | N | N
@@ -52,7 +82,7 @@ M O O D | [RobRichards](https://github.com/rhrhunter/vcv-robrichards) | rhrhunte
 MkII Automatone | [RobRichards](https://github.com/rhrhunter/vcv-robrichards) | rhrhunter | Y | Y | N
 Thermae | [RobRichards](https://github.com/rhrhunter/vcv-robrichards) | rhrhunter | Y | Y | N
 Warped Vinyl Hifi | [RobRichards](https://github.com/rhrhunter/vcv-robrichards) | rhrhunter | Y | Y | N
-NoteTake | [SchmickleWorks](https://github.com/cclark2a/SchmickleWorks) | cclark2a | Y | Y* currently generates error so that building fails | N 
+NoteTake | [SchmickleWorks](https://github.com/cclark2a/SchmickleWorks) | cclark2a | Y | Y* build fails | N 
 Abr | [Southpole](https://github.com/gbrandt1/southpole-vcvrack/issues/36#issuecomment-543947766) | gbrandt1/netboy3 | Y | N | N
 Annuli | [Southpole](https://github.com/gbrandt1/southpole-vcvrack/issues/36#issuecomment-543947766) | gbrandt1/netboy3 | Y | N | N
 Aux | [Southpole](https://github.com/gbrandt1/southpole-vcvrack/issues/36#issuecomment-543947766) | gbrandt1/netboy3 | Y | N | N
@@ -84,3 +114,19 @@ Splash | [Southpole](https://github.com/gbrandt1/southpole-vcvrack/issues/36#iss
 Splash (Parasites) | [Southpole](https://github.com/gbrandt1/southpole-vcvrack/issues/36#issuecomment-549085244) | gbrandt1/netboy3 | Y | N | N
 Sssh | [Southpole](https://github.com/gbrandt1/southpole-vcvrack/issues/36#issuecomment-543947766) | gbrandt1/netboy3 | Y | N | N
 Wriggle | [Southpole](https://github.com/gbrandt1/southpole-vcvrack/issues/36#issuecomment-543947766) | gbrandt1/netboy3 | Y | N | N
+Noise Machine | [Synbin](https://github.com/Synbin/Synbin-VCV-Modules) | Synbin | Y | Y | N
+Achilles | [TechTech Technologies](https://github.com/wlaub/vcv) | wlaub | Y | Y | N
+Athena | [TechTech Technologies](https://github.com/wlaub/vcv) | wlaub | Y | Y | N
+Convo | [TechTech Technologies](https://github.com/wlaub/vcv) | wlaub | Y | Y | N
+DAC | [TechTech Technologies](https://github.com/wlaub/vcv) | wlaub | Y | Y | N
+Mneme | [TechTech Technologies](https://github.com/wlaub/vcv) | wlaub | Y | Y | N
+Odysseus | [TechTech Technologies](https://github.com/wlaub/vcv) | wlaub | Y | Y | N
+Ouroboros | [TechTech Technologies](https://github.com/wlaub/vcv) | wlaub | Y | Y | N
+Pleiades | [TechTech Technologies](https://github.com/wlaub/vcv) | wlaub | Y | Y | N
+Polyphemus | [TechTech Technologies](https://github.com/wlaub/vcv) | wlaub | Y | Y | N
+Prometheus | [TechTech Technologies](https://github.com/wlaub/vcv) | wlaub | Y | Y | N
+QMod | [TechTech Technologies](https://github.com/wlaub/vcv) | wlaub | Y | Y | N
+Sisyphus | [TechTech Technologies](https://github.com/wlaub/vcv) | wlaub | Y | Y | N
+Vulcan | [TechTech Technologies](https://github.com/wlaub/vcv) | wlaub | Y | Y | N
+mDAC | [TechTech Technologies](https://github.com/wlaub/vcv) | wlaub | Y | Y | N
+tonerig-modal | [tonerig](https://github.com/PelleJuul/Modal) | PelleJuul | Y | Y | N

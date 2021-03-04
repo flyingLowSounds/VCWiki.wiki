@@ -1,5 +1,20 @@
 This is the unofficial wiki for vcv-rack.
 
+# On The Horizon
+Currently these plugins are under development but have not been officially released. They are likely still at a very early stage and may not even build from source. Use at your own risk.
+* [SnoozePad](https://github.com/TheodoreSnoozevelt/SnoozePad)
+* [CyShock](https://github.com/kinetikeith/CyShock)
+* [Eko Computerhythm](https://github.com/LOGUNIVPM/EKO-CR-DCMPSS2020)
+* [ABC](https://github.com/LOGUNIVPM/VCVBook)
+* [covidseq](https://github.com/giacecco/covidseq) these are js scripts for use with VCV Prototype
+* [JohannAsbjoernson](https://github.com/sansgout/VCV-Rack)
+* [SilverMoss](https://github.com/kaushalsali/SilverMoss)
+* [Holzschnabel](https://github.com/jensschulze/holzschnabel)
+* [pat](https://github.com/hatcatpat/PatsRackModules)
+* [State Machine Collection](https://github.com/dyselon/VCVStateMachine)
+* [VaseProtoPlugin](https://github.com/stephenhensley/VaseProto)
+* [vcvwindows](https://github.com/TobiasPrt/vcvwindows)
+
 # [Modules](https://github.com/flyingLowSounds/VCWiki/wiki/Modules)
 The main list of all modules (includes all known modules compatible with v1)
 

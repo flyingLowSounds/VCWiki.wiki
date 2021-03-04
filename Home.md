@@ -16,6 +16,8 @@ Currently these plugins are under development but have not been officially relea
 * [vcvwindows](https://github.com/TobiasPrt/vcvwindows)
 * [Ynys](https://github.com/Brenin-yr-Ynys/ynys)
 * [Uniek](https://github.com/NicoBunk/UniekRack)
+* [Dream-On](https://github.com/PaulPomeroy/Dream-On) js script for VCV Prototype
+* [ED9M Modular](https://github.com/ed9m/ed9m_vcv)
 
 # [Modules](https://github.com/flyingLowSounds/VCWiki/wiki/Modules)
 The main list of all modules (includes all known modules compatible with v1)

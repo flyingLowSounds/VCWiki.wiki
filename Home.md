@@ -14,6 +14,8 @@ Currently these plugins are under development but have not been officially relea
 * [State Machine Collection](https://github.com/dyselon/VCVStateMachine)
 * [VaseProtoPlugin](https://github.com/stephenhensley/VaseProto)
 * [vcvwindows](https://github.com/TobiasPrt/vcvwindows)
+* [Ynys](https://github.com/Brenin-yr-Ynys/ynys)
+* [Uniek](https://github.com/NicoBunk/UniekRack)
 
 # [Modules](https://github.com/flyingLowSounds/VCWiki/wiki/Modules)
 The main list of all modules (includes all known modules compatible with v1)

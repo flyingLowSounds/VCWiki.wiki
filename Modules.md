@@ -91,6 +91,9 @@ grid 64 | [monome](https://github.com/Dewb/monome-rack) | Dewb | Y | N (mac, win
 meadowphysics | [monome](https://github.com/Dewb/monome-rack) | Dewb | Y | N (mac, win)  Y (lin) | N
 teletype | [monome](https://github.com/Dewb/monome-rack) | Dewb | Y | N (mac, win)  Y (lin) | N
 white whale | [monome](https://github.com/Dewb/monome-rack) | Dewb | Y | N (mac, win)  Y (lin) | N
+Rationals | [mtsch](https://github.com/mtsch/mtsch-vcvrack-plugins/issues/8#issuecomment-535561154) | mtsch/netboy3 | Y | N (mac,win)  Y (lin) | N
+Sum | [mtsch](https://github.com/mtsch/mtsch-vcvrack-plugins/issues/8#issuecomment-535561154) | mtsch/netboy3 | Y | N (mac,win)  Y (lin) | N
+Trigger Panic! | [mtsch](https://github.com/mtsch/mtsch-vcvrack-plugins/issues/8#issuecomment-535561154) | mtsch/netboy3 | Y | N (mac,win)  Y (lin) | N
 AtenuSight | [Paralis Modular](https://github.com/PaeiChe/Paralis-Modular) | PaeiChe | Y | N (mac, win)  Y (lin) | N
 Mini Modal Synthesizer | [Paralis Modular](https://github.com/PaeiChe/Paralis-Modular) | PaeiChe | Y | N (mac, win)  Y (lin) | N
 Stiks | [Paralis Modular](https://github.com/PaeiChe/Paralis-Modular) | PaeiChe | Y | N (mac, win)  Y (lin) | N

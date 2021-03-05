@@ -2036,21 +2036,21 @@ Morphology | Frequency Domain | almostEric with JerrySV, Jatin Chowdhury
 Chronoblob2 | Alright Devices | Alright Devices
 T-Wrex | Alright Devices | Alright Devices
 Zzzorb | Alright Devices | Alright Devices
-Drums - Claps | Autodafe - DrumKit | Animated Circuits
-Drums - Closed Hats | Autodafe - DrumKit | Animated Circuits
-Drums - Cymbals | Autodafe - DrumKit | Animated Circuits
-Drums - HiHat Open | Autodafe - DrumKit | Animated Circuits
-Drums - Kick | Autodafe - DrumKit | Animated Circuits
-Drums - Mixer | Autodafe - DrumKit | Animated Circuits
-Drums - Ride | Autodafe - DrumKit | Animated Circuits
-Drums - Rim/Claves | Autodafe - DrumKit | Animated Circuits
-Drums - Snare | Autodafe - DrumKit | Animated Circuits
-[DR]UMSAMPLER | Autodafe - REDs FREE | Animated Circuits
-[H]ATS | Autodafe - REDs FREE | Animated Circuits
-[K]ICK | Autodafe - REDs FREE | Animated Circuits
-CO[S]INE | Autodafe - REDs FREE | Animated Circuits
-S[Q]UARE | Autodafe - REDs FREE | Animated Circuits
-TRES[AM]IGOS | Autodafe - REDs FREE | Animated Circuits
+Drums - Claps | Autodafe - DrumKit | Autodafe
+Drums - Closed Hats | Autodafe - DrumKit | Autodafe
+Drums - Cymbals | Autodafe - DrumKit | Autodafe
+Drums - HiHat Open | Autodafe - DrumKit | Autodafe
+Drums - Kick | Autodafe - DrumKit | Autodafe
+Drums - Mixer | Autodafe - DrumKit | Autodafe
+Drums - Ride | Autodafe - DrumKit | Autodafe
+Drums - Rim/Claves | Autodafe - DrumKit | Autodafe
+Drums - Snare | Autodafe - DrumKit | Autodafe
+[DR]UMSAMPLER | Autodafe - REDs FREE | Autodafe
+[H]ATS | Autodafe - REDs FREE | Autodafe
+[K]ICK | Autodafe - REDs FREE | Autodafe
+CO[S]INE | Autodafe - REDs FREE | Autodafe
+S[Q]UARE | Autodafe - REDs FREE | Autodafe
+TRES[AM]IGOS | Autodafe - REDs FREE | Autodafe
 Bit Crusher | Autodafe | Autodafe
 BPM Clock | Autodafe | Autodafe
 Chorus | Autodafe | Autodafe

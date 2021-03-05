@@ -27,8 +27,8 @@ Aunty Langton's | Alex Weatherley
 Aura Audio | Evan Murray
 Autinn | Nikolai V. Chr.
 Autodafe | Autodafe
-Autodafe - DrumKit | Animated Circuits
-Autodafe - REDs FREE | Animated Circuits
+Autodafe - DrumKit | Autodafe
+Autodafe - REDs FREE | Autodafe
 Axioma | Kaue Werner
 az | azrrik
 Bacon Music | @baconpaul

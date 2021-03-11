@@ -2,6 +2,7 @@ This is the unofficial wiki for vcv-rack.
 
 # On The Horizon
 Currently these plugins are under development but have not been officially released. They are likely still at a very early stage and may not even build from source. Use at your own risk.
+* [ODDSound MTS-ESP](https://github.com/ODDSound/MTS-ESP-VCVRack)
 * [htLocal](https://github.com/HTlocal/VCV-Modules-HTLocal)
 * [SnoozePad](https://github.com/TheodoreSnoozevelt/SnoozePad)
 * [CyShock](https://github.com/kinetikeith/CyShock)

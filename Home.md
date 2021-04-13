@@ -2,6 +2,7 @@ This is the unofficial wiki for vcv-rack.
 
 # On The Horizon
 Currently these plugins are under development but have not been officially released. They are likely still at a very early stage and may not even build from source. Use at your own risk.
+* [JustLogic](https://github.com/ricardo0almeida/JustLogic)
 * [DTFEE](https://github.com/dfeeuh/vcvplugins)
 * [ODDSound MTS-ESP](https://github.com/ODDSound/MTS-ESP-VCVRack)
 * [htLocal](https://github.com/HTlocal/VCV-Modules-HTLocal)

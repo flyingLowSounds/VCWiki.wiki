@@ -2,6 +2,7 @@ This is the unofficial wiki for vcv-rack.
 
 # On The Horizon
 Currently these plugins are under development but have not been officially released. They are likely still at a very early stage and may not even build from source. Use at your own risk.
+* [URack](https://github.com/eidetic-av/URack-VCV) "SDK for controlling 3D graphics from inside VCV Rack"
 * [MegamisModules](https://github.com/rbarnard/MegamisModules)
 * [JustLogic](https://github.com/ricardo0almeida/JustLogic)
 * [DTFEE](https://github.com/dfeeuh/vcvplugins)
